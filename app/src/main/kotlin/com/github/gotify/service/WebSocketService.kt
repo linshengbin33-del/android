@@ -327,6 +327,7 @@ internal class WebSocketService : Service() {
         extras: Map<String, Any>?,
         appId: Long
     ) {
+        if (priority <= 0L) return
         var intent: Intent
 
         val intentUrl = Extras.getNestedValue(
